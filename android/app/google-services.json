@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650888400436",
+    "project_id": "sih-app-92a2e",
+    "storage_bucket": "sih-app-92a2e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650888400436:android:86c165f701230cd1950461",
+        "android_client_info": {
+          "package_name": "com.example.safety_dept_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcYyNLOOMD-3yLHv5gDA8nhxA9ZoHA-G8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
